@@ -10,14 +10,14 @@ Gosto de pesquisar, me aprofundar e compartilhar o que aprendo. E encontro nos l
 
 ## 🧩 Projetos em destaque
 
-- [**Sistema de Recomendação de Livros**](https://github.com/leletpim/sistema-recomendacao-livros) — sistema híbrido de recomendação por conteúdo com TF-IDF e similaridade de cosseno, em Python
-- [**Contagem de Árvores por Imagens Aéreas**](https://github.com/leletpim/contagem-arvores-visao-computacional) — visão computacional com YOLOv11m e aprendizado semissupervisionado (projeto em equipe)
-- [**Jogo em C**](https://github.com/leletpim/jogo-letris-c) — desenvolvimento de jogo na linguagem C
+- [**Percepção Urbana de Brasília**](https://percepcao-brasilia.netlify.app): pesquisa em andamento na UnB que compara como um modelo de IA e as pessoas percebem ruas do Plano Piloto. O link leva ao site de coleta, aberto à participação
+- [**Contagem de Árvores por Imagens Aéreas**](https://github.com/leletpim/contagem-arvores-visao-computacional): visão computacional com YOLOv11m e aprendizado semissupervisionado (projeto em equipe)
+- [**Sistema de Recomendação de Livros**](https://github.com/leletpim/sistema-recomendacao-livros): sistema híbrido de recomendação com TF-IDF e similaridade de cosseno, em Python
 
 ## 🛠️ Habilidades
 
-**Linguagens:** Java · Python · C · JavaScript
-**Dados & ML:** scikit-learn · visão computacional · Power BI
-**Outros:** APIs REST · Spring Boot · Git
+- **Machine learning e dados:** Python · scikit-learn · visão computacional · Power BI
+- **Automação e DevOps:** Azure DevOps · CI/CD · Power Automate · Backstage · Git
+- **Linguagens:** Python · Java · JavaScript · TypeScript · C
 
 📫 **Contato:** leticiapimentelgarcia@gmail.com

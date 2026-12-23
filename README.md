@@ -1,5 +1,7 @@
 # 👋 Olá! Eu sou a Letícia!
 
+> **In English:** I'm a Computer Science student at the University of Brasília, where I do research in AI, and an IT Architecture intern at CASSI, a Brazilian health plan. My main interests are machine learning and automation. The projects below include a study comparing how AI and people perceive the streets of Brasília, a hospital vital signs monitor, tree counting in aerial images and a book recommender.
+
 Estudo e trabalho com tecnologia, uma área quase sempre vista como exata. Mas o que mais gosto é de usar a criatividade para solucionar problemas, facilitar processos e explorar áreas diferentes, principalmente machine learning.
 
 Na CASSI, estagio na equipe de Arquitetura de TI e atuo no desenvolvimento do portal do desenvolvedor, construído com o framework Backstage. Ele reúne o catálogo de APIs, as relações entre elas, as operações em depreciação e uma esteira para a criação de novos serviços.

@@ -23,4 +23,4 @@ Gosto de pesquisar, me aprofundar e compartilhar o que aprendo. E encontro nos l
 - **Automação e DevOps:** Azure DevOps · CI/CD · Power Automate · Backstage · Git
 - **Linguagens:** Python · Java · JavaScript · TypeScript · C
 
-📫 **Contato:** leticiapimentelgarcia@gmail.com
+📫 **Contato:** [LinkedIn](https://www.linkedin.com/in/let%C3%ADcia-pimentel-garcia-71699a26b) · leticiapimentelgarcia@gmail.com

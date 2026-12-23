@@ -13,6 +13,7 @@ Gosto de pesquisar, me aprofundar e compartilhar o que aprendo. E encontro nos l
 - [**Percepção Urbana de Brasília**](https://percepcao-brasilia.netlify.app): pesquisa em andamento na UnB que compara como um modelo de IA e as pessoas percebem ruas do Plano Piloto. O link leva ao site de coleta, aberto à participação
 - [**Contagem de Árvores por Imagens Aéreas**](https://github.com/leletpim/contagem-arvores-visao-computacional): visão computacional com YOLOv11m e aprendizado semissupervisionado (projeto em equipe)
 - [**Sistema de Recomendação de Livros**](https://github.com/leletpim/sistema-recomendacao-livros): sistema híbrido de recomendação com TF-IDF e similaridade de cosseno, em Python
+- [**Monitor Hospitalar**](https://github.com/leletpim/hospital-monitor-redes): plataforma que monitora sinais vitais de pacientes simulados, com alertas automáticos e painel web, em Python
 
 ## 🛠️ Habilidades
 

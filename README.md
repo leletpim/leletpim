@@ -1,10 +1,12 @@
 # 👋 Olá! Eu sou a Letícia!
 
-Acredito que programar é, antes de tudo, **expressão humana**: resolver problemas em linguagem computacional exige criatividade, visão de futuro e sensibilidade.
+Estudo e trabalho com tecnologia, uma área quase sempre vista como exata. Mas o que mais gosto é de usar a criatividade para solucionar problemas, facilitar processos e explorar áreas diferentes, principalmente machine learning.
 
-Estudo Ciência da Computação na Universidade de Brasília e estagio na equipe de Arquitetura de TI da CASSI. Tenho forte interesse por **dados e, especialmente, machine learning**, área sobre a qual quero me aprofundar ao longo da minha trajetória. Também me atrai construir em conjunto, usar a criatividade, trocar ideias e enxergar problemas por diferentes ângulos ao lado de outras pessoas.
+Na CASSI, estagio na equipe de Arquitetura de TI e atuo no desenvolvimento do portal do desenvolvedor, construído com o framework Backstage. Ele reúne o catálogo de APIs, as relações entre elas, as operações em depreciação e uma esteira para a criação de novos serviços.
 
-Curiosa por natureza, gosto de compartilhar o que aprendo e encontro nos livros uma forma de expandir meu repertório e minha visão de mundo.
+Curso Ciência da Computação na UnB, onde faço pesquisa em Inteligência Artificial.
+
+Gosto de pesquisar, me aprofundar e compartilhar o que aprendo. E encontro nos livros uma forma de expandir meu repertório.
 
 ## 🧩 Projetos em destaque
 
